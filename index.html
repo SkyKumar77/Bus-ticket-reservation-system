@@ -1,0 +1,72 @@
+<!-- index.html -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bus Reservation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>SkyBus Travels</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#">Routes</a>
+<a href="#">Offers</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+    
+<section class="hero">
+  <div class="hero-content">
+    <h1>Book Your Bus Tickets Instantly</h1>
+    <p>Fast, Secure & Comfortable Journey</p>
+  </div>
+</section>
+<section class="search-box">
+  <input type="text" id="from" placeholder="From City">
+  <input type="text" id="to" placeholder="To City">
+  <input type="date" id="date">
+  <select id="type">
+    <option>All Buses</option>
+    <option>AC Sleeper</option>
+    <option>Non AC</option>
+    <option>Luxury</option>
+  </select>
+  <button onclick="searchBus()">Search</button>
+</section>
+<div class="container">
+  <h2 class="section-title">Available Buses</h2>
+  <div class="routes">
+    <div class="card">
+      <h3>Express Travels</h3>
+      <p>Departure: 08:00 AM</p>
+      <p>Arrival: 02:00 PM</p>
+      <p>Price: ₹799</p>
+      <button onclick="selectBus('Express Travels',799)">Select</button>
+    </div>
+    <div class="card">
+      <h3>Royal Riders</h3>
+      <p>Departure: 10:30 AM</p>
+      <p>Arrival: 05:00 PM</p>
+      <p>Price: ₹999</p>
+      <button onclick="selectBus('Royal Riders',999)">Select</button>
+    </div>
+  </div>
+  <div class="booking-panel">
+    <h2>Select Seats</h2>
+    <div class="seat-layout" id="seats"></div>
+    <div class="summary">
+      <div>Bus: <span id="busName">None</span></div>
+      <div>Seats: <span id="seatCount">0</span></div>
+      <div>Total: ₹<span id="total">0</span></div>
+    </div>
+    <br>
+    <button onclick="bookNow()">Proceed to Book</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
